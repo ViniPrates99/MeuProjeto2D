@@ -918,7 +918,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 128233b03f23a4d43bff51bbacd6a91c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Parallax
-  factor: 0.93
+  factorX: 0.93
+  factorY: 1
 --- !u!1001 &486243403
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2068,7 +2069,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 128233b03f23a4d43bff51bbacd6a91c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Parallax
-  factor: 0.602
+  factorX: 0.602
+  factorY: 1
 --- !u!1 &1249920843
 GameObject:
   m_ObjectHideFlags: 0

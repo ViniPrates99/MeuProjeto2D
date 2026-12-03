@@ -10673,13 +10673,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: Eagle_Fly (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 6496907230848514029, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
+      propertyPath: speed
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6496907230848514029, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
+      propertyPath: patrolDistance
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 7598122677237081002, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 107.08
+      value: 111.07
       objectReference: {fileID: 0}
     - target: {fileID: 7598122677237081002, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 9.9
+      value: 9.57
       objectReference: {fileID: 0}
     - target: {fileID: 7598122677237081002, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11551,13 +11559,17 @@ PrefabInstance:
       propertyPath: m_Name
       value: Eagle_Fly (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 6496907230848514029, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
+      propertyPath: patrolDistance
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 7598122677237081002, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 105.68
+      value: 104.29
       objectReference: {fileID: 0}
     - target: {fileID: 7598122677237081002, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 13.55
+      value: 13.03
       objectReference: {fileID: 0}
     - target: {fileID: 7598122677237081002, guid: 8ab5cc9656150774fb6b1159983f4d63, type: 3}
       propertyPath: m_LocalPosition.z

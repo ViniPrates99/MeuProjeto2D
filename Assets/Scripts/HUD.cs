@@ -24,7 +24,7 @@ public class HUD : MonoBehaviour
     void Refresh()
     {
         var gm = GameManager.Instance;
-        gemsText.text  = $"Gemas: {gm.Gems}";
+        gemsText.text  = $"Cerejas: {gm.Gems}";
         scoreText.text = $"Pontos: {gm.Score}";
         livesText.text = $"Vidas: {gm.Lives}";
     }
