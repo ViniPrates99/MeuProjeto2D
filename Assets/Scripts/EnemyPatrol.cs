@@ -42,9 +42,17 @@ public class EnemyPatrol : MonoBehaviour
         sr.flipX = dir > 0;
     }
 
-    void OnCollisionEnter2D(Collision2D col)
+        void OnCollisionEnter2D(Collision2D col)
     {
-        if (dead || !col.collider.CompareTag("Player")) return;
+        if (dead) return;
+
+        // Bateu de lado em algo que não é a raposa (pilastra, parede, outro inimigo): dá meia-volta
+        if (!col.collider.CompareTag("Player"))
+        {
+            if (Mathf.Abs(col.GetContact(0).normal.x) > 0.5f)
+                dir = -dir;
+            return;
+        }
 
         // O pé da raposa está acima do centro do inimigo? Então foi pisão
         bool fromAbove = col.collider.bounds.min.y > transform.position.y;
