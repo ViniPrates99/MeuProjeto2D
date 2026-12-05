@@ -138,4 +138,4 @@ Todos os scripts ficam em `Assets/Scripts/`:
 
 ## 👤 Autor
 
-**Vinicius Quadros** – [@ViniPrates99](https://github.com/ViniPrates99)
+**Vinicius Quadros Prates** – [@ViniPrates99](https://github.com/ViniPrates99)
