@@ -23,7 +23,7 @@ Jogo de plataforma 2D desenvolvido na **Unity 6** com **C#** para a disciplina d
 ## ▶️ Como executar
 
 ### Jogo exportado (Windows)
-1. Baixe a pasta compactada do jogo (`FoxyCerejasPerdidas.zip`).
+1. Baixe `FoxyCerejasPerdidas.zip` na [página de Releases](https://github.com/ViniPrates99/MeuProjeto2D/releases/latest).
 2. Extraia todo o conteúdo para uma pasta.
 3. Execute o arquivo **`FoxyCerejasPerdidas.exe`**.
 
