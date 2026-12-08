@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class LevelExit : MonoBehaviour
 {
-    [SerializeField] private string nextScene = "Fase2";  // nome exato da próxima cena
+    [SerializeField] private string nextScene = "Fase2";  // nome exato da prÃ³xima cena
     [SerializeField] private float delay = 1f;
     [SerializeField] private AudioClip winSound;
 

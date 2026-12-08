@@ -7,18 +7,18 @@ public class EnemyPatrol : MonoBehaviour
     [SerializeField] private float speed = 2f;
     [SerializeField] private float patrolDistance = 3f;   // anda X tiles para cada lado
 
-    [Header("Pis„o")]
+    [Header("Pis√£o")]
     [SerializeField] private float stompBounce = 10f;     // quique da raposa ao pisar
     [SerializeField] private int stompPoints = 50;
 
     [Header("Feedback")]
     [SerializeField] private GameObject deathEffect;
-    [SerializeField] private AudioClip deathSound;        // Etapa 7
+    [SerializeField] private AudioClip deathSound;        // som tocado ao ser derrotado
 
     private Rigidbody2D rb;
     private SpriteRenderer sr;
     private float startX;
-    private int dir = -1;     // comeÁa indo para a esquerda
+    private int dir = -1;     // come√ßa indo para a esquerda
     private bool dead;
 
     void Awake()
@@ -32,13 +32,13 @@ public class EnemyPatrol : MonoBehaviour
     {
         if (dead) return;
 
-        // Chegou no limite? Inverte a direÁ„o
+        // Chegou no limite? Inverte a dire√ß√£o
         if (transform.position.x < startX - patrolDistance) dir = 1;
         else if (transform.position.x > startX + patrolDistance) dir = -1;
 
         rb.linearVelocity = new Vector2(dir * speed, rb.linearVelocity.y);
 
-        // O sprite do gamb· olha para a esquerda; vira quando vai para a direita
+        // O sprite do gamb√° olha para a esquerda; vira quando vai para a direita
         sr.flipX = dir > 0;
     }
 
@@ -46,7 +46,7 @@ public class EnemyPatrol : MonoBehaviour
     {
         if (dead) return;
 
-        // Bateu de lado em algo que n„o È a raposa (pilastra, parede, outro inimigo): d· meia-volta
+        // Bateu de lado em algo que n√£o √© a raposa (pilastra, parede, outro inimigo): d√° meia-volta
         if (!col.collider.CompareTag("Player"))
         {
             if (Mathf.Abs(col.GetContact(0).normal.x) > 0.5f)
@@ -54,7 +54,7 @@ public class EnemyPatrol : MonoBehaviour
             return;
         }
 
-        // O pÈ da raposa est· acima do centro do inimigo? Ent„o foi pis„o
+        // O p√© da raposa est√° acima do centro do inimigo? Ent√£o foi pis√£o
         bool fromAbove = col.collider.bounds.min.y > transform.position.y;
 
         if (fromAbove)
@@ -82,7 +82,7 @@ public class EnemyPatrol : MonoBehaviour
         Destroy(gameObject);
     }
 
-    // Desenha a ·rea de patrulha na Scene (linha vermelha)
+    // Desenha a √°rea de patrulha na Scene (linha vermelha)
     void OnDrawGizmosSelected()
     {
         float center = Application.isPlaying ? startX : transform.position.x;

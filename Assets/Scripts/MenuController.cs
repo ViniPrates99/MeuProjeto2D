@@ -4,12 +4,12 @@ using UnityEngine.SceneManagement;
 
 public class MenuController : MonoBehaviour
 {
-    [SerializeField] private TMP_Text finalScoreText; // opcional: só na tela de vitória
+    [SerializeField] private TMP_Text finalScoreText; // opcional: sÃ³ na tela de vitÃ³ria
 
     void Start()
     {
         if (finalScoreText != null && GameManager.Instance != null)
-            finalScoreText.text = $"Pontuação final: {GameManager.Instance.Score}\nCerejas: {GameManager.Instance.Gems}";
+            finalScoreText.text = $"PontuaÃ§Ã£o final: {GameManager.Instance.Score}\nCerejas: {GameManager.Instance.Gems}";
     }
 
     public void StartGame()
@@ -37,6 +37,6 @@ public class MenuController : MonoBehaviour
 
     public void QuitGame()
     {
-        Application.Quit(); // só funciona no jogo exportado
+        Application.Quit(); // sÃ³ funciona no jogo exportado
     }
 }

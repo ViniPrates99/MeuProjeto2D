@@ -6,6 +6,6 @@ public class AutoDestroy : MonoBehaviour
 
     void Start()
     {
-        Destroy(gameObject, lifetime); // some depois do tempo da animação
+        Destroy(gameObject, lifetime); // some depois do tempo da animaÃ§Ã£o
     }
 }

@@ -5,7 +5,7 @@ public class Collectible : MonoBehaviour
 {
     [SerializeField] private int points = 10;
     [SerializeField] private GameObject pickupEffect;  // efeito visual
-    [SerializeField] private AudioClip pickupSound;    // som (preencheremos na Etapa 7)
+    [SerializeField] private AudioClip pickupSound;    // som tocado ao coletar
 
     private bool collected;
 

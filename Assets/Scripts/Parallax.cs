@@ -1,12 +1,12 @@
 using UnityEngine;
 using UnityEngine.Serialization;
 
-// Roda DEPOIS do CameraFollow, para n„o tremer
+// Roda DEPOIS do CameraFollow, para n√£o tremer
 [DefaultExecutionOrder(100)]
 public class Parallax : MonoBehaviour
 {
-    // 0 = move junto com o cen·rio (perto)   1 = fica grudado na c‚mera (muito longe)
-    [FormerlySerializedAs("factor")]   // mantÈm o valor que vocÍ j· tinha configurado
+    // 0 = move junto com o cen√°rio (perto)   1 = fica grudado na c√¢mera (muito longe)
+    [FormerlySerializedAs("factor")]   // mant√©m o valor salvo quando o campo se chamava "factor"
     [Range(0f, 1f)] [SerializeField] private float factorX = 0.5f;
     [Range(0f, 1f)] [SerializeField] private float factorY = 1f;
 

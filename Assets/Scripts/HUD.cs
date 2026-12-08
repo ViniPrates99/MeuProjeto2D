@@ -16,7 +16,7 @@ public class HUD : MonoBehaviour
 
     void OnDestroy()
     {
-        // Para de escutar quando a HUD é destruída (ex.: troca de fase)
+        // Para de escutar quando a HUD Ã© destruÃ­da (ex.: troca de fase)
         if (GameManager.Instance != null)
             GameManager.Instance.OnStatsChanged -= Refresh;
     }

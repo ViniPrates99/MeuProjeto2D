@@ -5,10 +5,10 @@ using UnityEngine;
 public class PlayerHealth : MonoBehaviour
 {
     [SerializeField] private float invincibleTime = 1.5f;      // tempo piscando, imune
-    [SerializeField] private float hurtLockTime = 0.4f;        // tempo sem controle apÛs o golpe
+    [SerializeField] private float hurtLockTime = 0.4f;        // tempo sem controle ap√≥s o golpe
     [SerializeField] private Vector2 knockback = new Vector2(6f, 8f);
     [SerializeField] private float fallLimitY = -10f;          // abaixo disso = caiu no buraco
-    [SerializeField] private AudioClip hurtSound;              // preencheremos na Etapa 7
+    [SerializeField] private AudioClip hurtSound;              // som tocado ao levar dano
 
     private Rigidbody2D rb;
     private SpriteRenderer sr;
@@ -28,7 +28,7 @@ public class PlayerHealth : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
         movement = GetComponent<PlayerMovement>();
-        respawnPoint = transform.position; // comeÁa onde o player foi colocado na cena
+        respawnPoint = transform.position; // come√ßa onde o player foi colocado na cena
     }
 
     void Update()
@@ -59,7 +59,7 @@ public class PlayerHealth : MonoBehaviour
     {
         invincible = true;
 
-        // Tira o controle do jogador por um instante e toca a animaÁ„o de dano
+        // Tira o controle do jogador por um instante e toca a anima√ß√£o de dano
         movement.enabled = false;
         anim.SetBool(IsGroundedHash, true);   // impede o Animator de trocar para Jump/Fall durante o golpe
         anim.SetBool(IsClimbingHash, false);
@@ -68,7 +68,7 @@ public class PlayerHealth : MonoBehaviour
         yield return new WaitForSeconds(hurtLockTime);
         movement.enabled = true;
 
-        // Pisca enquanto est· invencÌvel
+        // Pisca enquanto est√° invenc√≠vel
         float t = 0f;
         while (t < invincibleTime)
         {

@@ -13,10 +13,10 @@ public class PlayerMovement : MonoBehaviour
     [Header("Escalada")]
     [SerializeField] private float climbSpeed = 4f;
 
-    [Header("¡udio")]
+    [Header("√Åudio")]
     [SerializeField] private AudioClip jumpSound;
 
-    [Header("DetecÁ„o de ch„o")]
+    [Header("Detec√ß√£o de ch√£o")]
     [SerializeField] private Transform groundCheck;
     [SerializeField] private float groundCheckRadius = 0.2f;
     [SerializeField] private LayerMask groundLayer;
@@ -32,11 +32,11 @@ public class PlayerMovement : MonoBehaviour
     private bool isRunning;
     private bool jumpPressed;
     private bool isGrounded;
-    private bool onLadder;        // est· dentro da ·rea da escada?
-    private bool isClimbing;      // est· de fato escalando?
+    private bool onLadder;        // est√° dentro da √°rea da escada?
+    private bool isClimbing;      // est√° de fato escalando?
     private float defaultGravity;
 
-    // Par‚metros do Animator
+    // Par√¢metros do Animator
     private static readonly int SpeedHash      = Animator.StringToHash("Speed");
     private static readonly int IsGroundedHash = Animator.StringToHash("IsGrounded");
     private static readonly int VelocityYHash  = Animator.StringToHash("VelocityY");
@@ -68,21 +68,21 @@ public class PlayerMovement : MonoBehaviour
         isRunning = kb.leftShiftKey.isPressed;
         if (kb.spaceKey.wasPressedThisFrame) jumpPressed = true;
 
-        // ComeÁa a escalar ao apertar cima/baixo dentro da escada
+        // Come√ßa a escalar ao apertar cima/baixo dentro da escada
         if (onLadder && verticalInput != 0) isClimbing = true;
 
-        // Descendo e encostou no ch„o: solta da escada
+        // Descendo e encostou no ch√£o: solta da escada
         if (isClimbing && isGrounded && verticalInput < 0) isClimbing = false;
 
         if (moveInput != 0) sr.flipX = moveInput < 0;
 
-        // --- AnimaÁ„o ---
+        // --- Anima√ß√£o ---
         anim.SetFloat(SpeedHash, Mathf.Abs(moveInput));
         anim.SetBool(IsGroundedHash, isGrounded);
         anim.SetFloat(VelocityYHash, rb.linearVelocity.y);
         anim.SetBool(IsClimbingHash, isClimbing);
 
-        // Parado na escada: congela a animaÁ„o de escalar
+        // Parado na escada: congela a anima√ß√£o de escalar
         bool paradoNaEscada = isClimbing && verticalInput == 0 && moveInput == 0;
         anim.speed = paradoNaEscada ? 0f : 1f;
     }
@@ -131,7 +131,7 @@ public class PlayerMovement : MonoBehaviour
         rb.gravityScale = defaultGravity;
     }
 
-    // --- DetecÁ„o da escada (Triggers) ---
+    // --- Detec√ß√£o da escada (Triggers) ---
     void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Ladder")) onLadder = true;

@@ -36,7 +36,7 @@ public class AudioManager : MonoBehaviour
 
     public void PlayMusic(AudioClip clip)
     {
-        if (musicSource.clip == clip && musicSource.isPlaying) return; // j· est· tocando
+        if (musicSource.clip == clip && musicSource.isPlaying) return; // j√° est√° tocando
         musicSource.clip = clip;
         musicSource.Play();
     }

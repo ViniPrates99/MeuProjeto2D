@@ -2,14 +2,14 @@ using UnityEngine;
 
 public class CameraFollow : MonoBehaviour
 {
-    [SerializeField] private Transform target;          // quem a c‚mera segue
+    [SerializeField] private Transform target;          // quem a c√¢mera segue
     [SerializeField] private float smoothTime = 0.15f;  // quanto menor, mais "grudada"
     [SerializeField] private Vector2 offset = new Vector2(0f, 1.5f);
 
     [Header("Limites da fase")]
-    [SerializeField] private float minX = 0f;    // n„o mostra o vazio ‡ esquerda
-    [SerializeField] private float maxX = 100f;  // nem ‡ direita do fim da fase
-    [SerializeField] private float minY = 0f;    // nem embaixo do ch„o
+    [SerializeField] private float minX = 0f;    // n√£o mostra o vazio √† esquerda
+    [SerializeField] private float maxX = 100f;  // nem √† direita do fim da fase
+    [SerializeField] private float minY = 0f;    // nem embaixo do ch√£o
 
     private Vector3 velocity; // usado internamente pelo SmoothDamp
 
@@ -21,7 +21,7 @@ public class CameraFollow : MonoBehaviour
         Vector3 desired = new Vector3(
             target.position.x + offset.x,
             target.position.y + offset.y,
-            transform.position.z);  // o Z da c‚mera nunca muda
+            transform.position.z);  // o Z da c√¢mera nunca muda
 
         desired.x = Mathf.Clamp(desired.x, minX, maxX);
         desired.y = Mathf.Max(desired.y, minY);
